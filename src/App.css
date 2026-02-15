@@ -187,3 +187,9 @@ h2 {
 .button.submit:hover {
   background-color: #6B5010;
 }
+
+.student-info {
+  color: #666;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}

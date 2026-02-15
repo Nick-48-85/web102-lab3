@@ -9,6 +9,7 @@ function App() {
           <span className="coffee-icon">☕</span> On My Grind
         </h1>
         <p>So you think you can barista? Let's put that to the test...</p>
+        <p className="student-info">Nicholas Campos | Z#: Z23649409</p>
       </div>
       <BaristaForm />
     </>
