@@ -1,0 +1,139 @@
+{
+  "drinks": [
+    {
+      "name": "toffee almond cappuccino",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "toffee",
+        "milk": "almond",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "caramel frappuccino",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "caramel",
+        "milk": "cow",
+        "blended": "yes"
+      }
+    },
+    {
+      "name": "vanilla oat latte",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "vanilla",
+        "milk": "oat",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "mocha frappuccino",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "mocha",
+        "milk": "cow",
+        "blended": "yes"
+      }
+    },
+    {
+      "name": "caramel macchiato",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "caramel",
+        "milk": "cow",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "iced vanilla almond latte",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "vanilla",
+        "milk": "almond",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "maple oat cappuccino",
+      "ingredients": {
+        "temp": "lukewarm",
+        "syrup": "maple",
+        "milk": "oat",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "mocha almond frappuccino",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "mocha",
+        "milk": "almond",
+        "blended": "yes"
+      }
+    },
+    {
+      "name": "toffee goat milk latte",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "toffee",
+        "milk": "goat",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "vanilla bean frappuccino",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "vanilla",
+        "milk": "cow",
+        "blended": "yes"
+      }
+    },
+    {
+      "name": "salted caramel frappuccino",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "caramel",
+        "milk": "cow",
+        "blended": "turbo"
+      }
+    },
+    {
+      "name": "hot chocolate",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "mocha",
+        "milk": "cow",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "black coffee",
+      "ingredients": {
+        "temp": "hot",
+        "syrup": "none",
+        "milk": "none",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "iced caramel oat latte",
+      "ingredients": {
+        "temp": "cold",
+        "syrup": "caramel",
+        "milk": "oat",
+        "blended": "no"
+      }
+    },
+    {
+      "name": "maple almond cappuccino",
+      "ingredients": {
+        "temp": "lukewarm",
+        "syrup": "maple",
+        "milk": "almond",
+        "blended": "no"
+      }
+    }
+  ]
+}
